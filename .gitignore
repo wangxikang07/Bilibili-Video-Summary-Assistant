@@ -1,0 +1,21 @@
+# 配置文件（含 API Key、Cookie 等敏感信息）
+api.txt
+
+# 构建产物
+dist/
+build/
+*.spec
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 个人调试日志
+debug_log.txt
+
+# Claude AI 配置
+.claude/
+
+# 操作系统文件
+Thumbs.db
+.DS_Store

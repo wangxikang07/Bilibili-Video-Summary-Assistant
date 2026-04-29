@@ -1,0 +1,5 @@
+# B站视频总结助手 配置文件
+# 将本文件重命名为 api.txt 并填写以下配置项
+api_key=sk-your-deepseek-api-key-here
+model=deepseek-chat
+# bili_cookie=你的B站SESSDATA（可选，用于获取AI智能字幕）
